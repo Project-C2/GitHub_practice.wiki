@@ -2,18 +2,17 @@
 
 #### function関連
 
-- [職を作る上でのポイント](https://github.com/Project-C2/Project.C2/wiki/%E8%81%B7%E3%82%92%E4%BD%9C%E3%82%8B%E4%B8%8A%E3%81%A7%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
-
+- [職を作る上でのポイント](https://github.com/Project-C2/GitHub_practice/wiki/%E8%81%B7%E3%82%92%E4%BD%9C%E3%82%8B%E4%B8%8A%E3%81%A7%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
 #### GitHub関連
 
-- [新規職業を追加するには？](https://github.com/Project-C2/Project.C2/wiki/%E6%96%B0%E8%81%B7%E8%BF%BD%E5%8A%A0%E6%89%8B%E9%A0%86)
+- [新規職業を追加するには？](https://github.com/Project-C2/GitHub_practice/wiki/%E6%96%B0%E8%81%B7%E8%BF%BD%E5%8A%A0%E6%89%8B%E9%A0%86)
 
-- [既存職の調整を行うには？](https://github.com/Project-C2/Project.C2/wiki/%E8%81%B7%E6%A5%AD%E3%81%AE%E8%AA%BF%E6%95%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [既存職の調整を行うには？](https://github.com/Project-C2/GitHub_practice/wiki/%E8%81%B7%E6%A5%AD%E3%81%AE%E8%AA%BF%E6%95%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 
 ### こんな時は
 
-- [開発したものが消えた！？](https://github.com/Project-C2/Project.C2/wiki/%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8C%E6%B6%88%E3%81%88%E3%81%9F%EF%BC%81%EF%BC%9F)
+- [開発したものが消えた！？](https://github.com/Project-C2/GitHub_practice/wiki/%E9%96%8B%E7%99%BA%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8C%E6%B6%88%E3%81%88%E3%81%9F%EF%BC%81%EF%BC%9F)
 
 ### 役に立つ外部リンク
 
