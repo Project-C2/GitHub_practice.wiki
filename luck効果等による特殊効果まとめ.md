@@ -6,6 +6,11 @@ Amplifierが変わると効果が変わる仕組みなのでLv被りの無いよ
 function場所は『project-c\functions\general\0-luckeffection.mcfunction』。
 
 ## 幸運効果
+### Amplifier:99
+ノックバック無効効果。
+
+付与すると試合中ノックバックしなくなる。
+
 ### Amplifier:100,101,117
 CT加速効果。
 
