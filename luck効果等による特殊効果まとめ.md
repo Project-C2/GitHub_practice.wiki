@@ -5,6 +5,10 @@ Amplifierが変わると効果が変わる仕組みなのでLv被りの無いよ
 
 function場所は『project-c\functions\general\0-luckeffection.mcfunction』。
 
+これらの効果をスキルなどで直接付けたい場合幸運効果などを経由せずにscoreboardや直接functionを起動することを推奨。
+
+基本的に汎用的な効果を設定することが望ましい。
+
 ## 幸運効果
 
 ### Amplifier:100,101,117
@@ -33,12 +37,12 @@ Amplifier:104はラピスチームに、Amplifier:105はレッドチームに、
 ### Amplifier:106
 CT倍速効果。
 
-全てのスキルのCTが倍速で回復する。
+全てのスキルのCTが倍速で回復する。(全スキルのCTスコアが1tickに１ずつ増加する。)
 
 ### Amplifier:107
 CT加速効果。
 
-全てのスキルのCTが1.5倍で回復する。
+全てのスキルのCTが1.5倍で回復する。(全スキルのCTスコアが2tickに1ずつ増加する。)
 
 ### Amplifier:108
 はてなポーションの効果。
@@ -150,7 +154,7 @@ HurtTimeが9になると負傷Ⅰを受ける。
 
 ### Amplifier:104
 CT回復遅延効果。
-再生を削除する。
+全スキルのCTが1/2tick増加する。
 
 ### Amplifier:105
 ノックバック無効効果。
